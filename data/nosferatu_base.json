@@ -1,0 +1,132 @@
+{
+  "title": "Nosferatu",
+  "source_type": "film",
+  "origin": "1922 German Expressionist Horror",
+  "summary": "An estate agent travels to a remote castle to meet the mysterious Count Orlok, who is in fact a vampire. Orlok becomes obsessed with the agent's wife and brings plague and death to their town.",
+  "structure": {
+    "acts": [
+      {
+        "act_number": 1,
+        "name": "Journey to the Castle",
+        "summary": "Hutter leaves his home and wife to travel to Count Orlok's remote castle, ignoring ominous warnings.",
+        "key_events": [
+          "Hutter receives assignment to visit Orlok",
+          "Locals warn him about the castle and the vampire",
+          "Hutter travels through eerie landscape",
+          "Arrival at the castle"
+        ]
+      },
+      {
+        "act_number": 2,
+        "name": "Revelation of the Vampire",
+        "summary": "Hutter realizes Orlok is a vampire as strange events and nocturnal encounters unfold in the castle.",
+        "key_events": [
+          "Orlok signs the property contract",
+          "Hutter discovers bite marks on his neck",
+          "Orlok is seen rising from his coffin",
+          "Hutter attempts to escape"
+        ]
+      },
+      {
+        "act_number": 3,
+        "name": "Orlok Travels to Town",
+        "summary": "Orlok departs in a coffin-filled ship for Hutter's town, bringing death and plague as Ellen senses his approach.",
+        "key_events": [
+          "Coffins loaded onto ship",
+          "Crew falls ill one by one",
+          "Ship arrives with no living sailors",
+          "Plague spreads in the town"
+        ]
+      },
+      {
+        "act_number": 4,
+        "name": "Sacrifice and Confrontation",
+        "summary": "Ellen learns that only a pure-hearted sacrifice can stop the vampire. She lures Orlok and sacrifices herself as dawn approaches.",
+        "key_events": [
+          "Ellen reads about defeating the vampire",
+          "She invites Orlok into her home",
+          "Orlok feeds on Ellen through the night",
+          "Sunrise destroys Orlok as Ellen dies"
+        ]
+      }
+    ]
+  },
+  "characters": [
+    {
+      "name": "Hutter",
+      "role": "protagonist",
+      "archetype": "Naive Everyman",
+      "core_traits": ["optimistic", "curious", "loving husband", "brave but unprepared"],
+      "motivations": ["advance career", "provide for his wife Ellen", "survive Orlok"],
+      "relationships": {
+        "Ellen": "devoted husband",
+        "Orlok": "unwitting business associate turned prey"
+      },
+      "arc": "Begins as naive and dismissive of danger, becomes a witness to horror and desperate to protect Ellen"
+    },
+    {
+      "name": "Ellen",
+      "role": "deuteragonist",
+      "archetype": "Self-Sacrificing Heroine",
+      "core_traits": ["sensitive", "intuitive", "selfless", "resolute"],
+      "motivations": ["protect her town", "save Hutter", "end Orlok's terror"],
+      "relationships": {
+        "Hutter": "beloved wife",
+        "Orlok": "object of his predatory obsession"
+      },
+      "arc": "From anxious, haunted figure to conscious martyr who chooses sacrifice to end the plague"
+    },
+    {
+      "name": "Count Orlok",
+      "role": "antagonist",
+      "archetype": "Predatory Monster",
+      "core_traits": ["cold", "relentless", "parasitic", "inhuman"],
+      "motivations": ["feed on blood", "spread death", "possess Ellen"],
+      "relationships": {
+        "Hutter": "prey",
+        "Ellen": "fixation and target"
+      },
+      "arc": "An almost unstoppable force of horror undone only by selfless sacrifice and natural law"
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Fear of the Other",
+      "description": "Dread of the unknown outsider who brings corruption and death",
+      "manifestations": ["Orlok's foreignness", "townsfolk's panic", "plague imagery"]
+    },
+    {
+      "theme": "Sacrifice for the Many",
+      "description": "One person's deliberate sacrifice can save an entire community",
+      "manifestations": ["Ellen's choice to lure Orlok", "her acceptance of death"]
+    },
+    {
+      "theme": "Powerlessness and Agency",
+      "description": "Characters struggle between helplessness and taking decisive action",
+      "manifestations": ["Hutter's captivity", "Ellen's ultimate act of agency"]
+    }
+  ],
+  "conflicts": [
+    {
+      "type": "external",
+      "description": "Count Orlok vs the town",
+      "stakes": "Lives of the townspeople and the survival of the community"
+    },
+    {
+      "type": "internal",
+      "description": "Ellen's fear versus her resolve to sacrifice herself",
+      "stakes": "Her life and sense of purpose"
+    }
+  ],
+  "symbolic_elements": [
+    {
+      "element": "Plague",
+      "meaning": "Manifestation of Orlok's presence and a metaphor for spreading corruption"
+    },
+    {
+      "element": "Sunlight",
+      "meaning": "Natural justice and the limit of monstrous power"
+    }
+  ]
+}
+

@@ -1,0 +1,355 @@
+{
+  "title": "Ramayana",
+  "source_type": "epic",
+  "origin": "Ancient Indian Epic (Valmiki's composition, ~500-100 BCE)",
+  "summary": "The epic tale of Prince Rama's journey from rightful heir to exiled wanderer to triumphant king. When palace intrigue forces him into 14 years of forest exile, Rama accepts his fate with unwavering adherence to dharma (righteous duty). His devoted wife Sita and loyal brother Lakshmana accompany him into the wilderness. Their peaceful exile shatters when Ravana, the powerful demon king of Lanka, becomes obsessed with Sita's beauty and virtue, abducting her through deception. What follows is an epic quest spanning kingdoms and mythical lands, as Rama forges an alliance with Hanuman and the vanara army, builds an impossible bridge across the ocean, and wages war against Ravana's seemingly invincible forces. The story explores the eternal conflict between dharma and adharma, testing whether righteousness can triumph over raw power, whether loyalty can survive impossible trials, and whether virtue must be proven through suffering. At its heart, the Ramayana asks: what does it mean to be truly good in a world that often punishes goodness?",
+  
+  "structure": {
+    "acts": [
+      {
+        "act_number": 1,
+        "name": "Exile and Forest Life",
+        "summary": "Rama, beloved eldest prince and rightful heir to Ayodhya's throne, is suddenly exiled for 14 years due to his stepmother Kaikeyi's political manipulation using old promises made by his father King Dasharatha. Despite the injustice and his father's grief-stricken pleas to stay, Rama accepts exile without anger or protest—his duty to honor his father's word outweighs his right to the throne. Sita, his wife, refuses to remain in luxury and insists on sharing his hardship, demonstrating that her devotion transcends comfort and status. Lakshmana, his younger brother, abandons his own wife and position to serve as Rama's protector. The three enter the Dandaka forest, trading royal garments for bark cloth and palace life for a simple hermitage. In the forest, they live among ascetic sages, protecting holy men from demon attacks and experiencing a life stripped of worldly power but rich in spiritual purpose. This act establishes Rama's essential character: he is not a hero because he seeks glory, but because he accepts duty even when it costs him everything.",
+        "key_events": [
+          "Kaikeyi demands Rama's exile using old boons; Dasharatha is heartbroken but bound by his word",
+          "Rama accepts exile calmly, renouncing his claim to throne without bitterness or resistance",
+          "Sita insists on accompanying Rama despite his attempts to dissuade her; Lakshmana joins voluntarily",
+          "The three cross the Ganga river, symbolically leaving civilization for wilderness",
+          "Simple living in Panchavati ashram—building huts, gathering food, protecting sages from demons",
+          "Rama kills demons who threaten the forest hermitages, establishing himself as protector of the righteous",
+          "Encounter with Surpanakha (Ravana's sister) who desires Rama; Lakshmana disfigures her when she attacks Sita"
+        ]
+      },
+      {
+        "act_number": 2,
+        "name": "The Abduction",
+        "summary": "Ravana, the ten-headed demon king of Lanka—immensely powerful, learned in the Vedas, but consumed by arrogance and desire—hears of Sita's extraordinary beauty and virtue from his disfigured sister Surpanakha. Obsessed with possessing what he cannot have, Ravana plots an elaborate deception. His uncle Maricha transforms into a golden deer of impossible beauty, luring Sita's attention. When she asks Rama to capture it, he pursues deep into the forest. The deer, mortally wounded, cries out in Rama's voice for help. Sita, hearing what she believes is her husband's distress, forces Lakshmana to abandon his guard duty and search for Rama. In that unguarded moment, Ravana appears in the disguise of a holy man. When Sita offers him hospitality as dharma requires, he reveals his true form and abducts her by force, carrying her away in his flying chariot. Jatayu, an elderly vulture and friend of Rama's father, fights valiantly to stop Ravana but is mortally wounded. Rama and Lakshmana return to find Sita gone—their hermitage ransacked, Jatayu dying, and no trace of Sita except her jewelry dropped as markers of her path. Rama's anguish is profound; for the first time, the perfectly controlled prince experiences devastating grief and rage.",
+        "key_events": [
+          "Surpanakha reports to Ravana about Sita's beauty and Rama's humiliation of her",
+          "Ravana enlists Maricha to become the golden deer (maya mriga) despite Maricha's warnings",
+          "Sita becomes enchanted by the impossible golden deer, desires it as a pet",
+          "Rama pursues the deer deep into forest; shoots it with arrow",
+          "Dying Maricha cries 'Ha Lakshmana! Ha Sita!' in Rama's voice—deception complete",
+          "Sita, hearing the false cry, accuses Lakshmana of cowardice and forces him to leave her",
+          "Ravana appears as ascetic, then reveals true form when Sita refuses his advances",
+          "Abduction by force—Sita calls to the trees and animals to witness her kidnapping",
+          "Jatayu attacks Ravana mid-flight, fights heroically but is defeated and mortally wounded",
+          "Sita drops jewelry as trail markers as she's carried away",
+          "Rama and Lakshmana discover empty ashram; Jatayu tells them of Ravana before dying",
+          "Rama's grief and rage—the controlled prince breaks, swearing vengeance"
+        ]
+      },
+      {
+        "act_number": 3,
+        "name": "Alliance and Search",
+        "summary": "Lost in grief and wandering the forest searching for Sita, Rama encounters Hanuman, the wise and powerful vanara (monkey-being) warrior serving the exiled vanara king Sugriva. Recognizing kindred spirits in exile, they form a deep alliance—Rama helps Sugriva defeat his tyrannical brother Vali and reclaim his kingdom, and in return Sugriva pledges his entire army to search for Sita. Hanuman emerges as the key figure: devoted, clever, and possessing extraordinary powers he barely recognizes in himself. When all search parties fail, Hanuman alone persists, making an impossible leap across the ocean to Lanka based on faith in Rama rather than certainty of success. In Lanka, he navigates the demon fortress carefully, finally discovering Sita in Ashoka grove—imprisoned but unbroken, having refused all of Ravana's threats and temptations, still wearing the same clothes from her abduction as a mark of her unchanged devotion. Hanuman gives her Rama's ring as proof, and she gives him a hair ornament for Rama. To test Lanka's defenses and provoke Ravana, Hanuman allows himself to be captured, then sets fire to the city before escaping. He returns with intelligence, proof of Sita's location, and—most importantly—the message that Sita's spirit remains undefeated.",
+        "key_events": [
+          "Rama meets Hanuman who is searching for righteous allies for his king Sugriva",
+          "Rama learns Sugriva was exiled by his brother Vali who stole his kingdom and wife",
+          "Alliance formed: Rama will help Sugriva; Sugriva will help find Sita",
+          "Rama kills Vali in single combat (controversial act—killing from hiding)",
+          "Sugriva crowned king; pledges entire vanara army to Rama's cause",
+          "Search parties sent in all four directions to find Sita",
+          "Sampati (Jatayu's brother) tells southern search party that Sita is in Lanka across the ocean",
+          "Hanuman realizes his dormant powers when challenged to leap 100 yojanas across ocean",
+          "Hanuman's impossible leap—growing in size, crossing the ocean, embodying pure devotion",
+          "Infiltrating Lanka—Hanuman carefully searches the demon fortress at night",
+          "Finding Sita in Ashoka grove—she is guarded, thin from fasting, but unbroken in spirit",
+          "Exchange of tokens: Rama's ring to Sita (proof), Sita's ornament to Rama (connection)",
+          "Hanuman allows capture to test Ravana's court; tail set on fire as punishment",
+          "Burning of Lanka—Hanuman escapes using his burning tail to set the city aflame",
+          "Return to Rama with proof, intelligence, and Sita's message of faith"
+        ]
+      },
+      {
+        "act_number": 4,
+        "name": "War and Victory",
+        "summary": "With Sita's location confirmed, Rama prepares for war against the most powerful kingdom in the three worlds. The vanara army faces an impossible obstacle—the vast ocean separating them from Lanka. Through prayer and determination, they construct a miraculous bridge of floating stones (each stone bearing Rama's name refuses to sink), demonstrating that collective action empowered by righteousness can overcome any barrier. The battle for Lanka is epic in scale: Ravana commands armies of powerful demons, supernatural weapons, and dark magic. His brother Vibhishana defects to Rama's side, unable to support Ravana's adharma any longer, providing crucial intelligence. The war tests everyone—Lakshmana is nearly killed by Ravana's son Indrajit and only revived by Hanuman bringing an entire mountain of healing herbs. Rama faces Ravana in single combat multiple times; Ravana is nearly immortal, his heads growing back when severed. Only when Rama invokes the ultimate weapon, the Brahmastra, does he pierce Ravana's heart where his immortality charm resides. Ravana falls—not just a villain defeated, but a learned, powerful being destroyed by his own unchecked desire and arrogance. Even in death, Rama honors him as a worthy adversary, ordering his respectful cremation. Sita is freed, but the victory is complicated by what comes next.",
+        "key_events": [
+          "Rama's army reaches the ocean shore; seemingly impossible barrier",
+          "Rama prays to Ocean God; when prayers fail, threatens to dry the ocean with weapons",
+          "Ocean God appears, suggests building a bridge; Nala designs it",
+          "Vanara army builds miraculous floating stone bridge (Ram Setu) to Lanka",
+          "Army crosses into Lanka; Ravana's fortress city confronted",
+          "Vibhishana (Ravana's brother) defects to Rama, rejected by Ravana for counseling surrender",
+          "Great battle begins—demons vs vanaras, supernatural weapons deployed",
+          "Kumbhakarna (Ravana's giant brother) awakened, fights ferociously before being killed",
+          "Indrajit (Ravana's son) nearly kills Lakshmana with powerful serpent weapon",
+          "Hanuman flies to Himalayas, brings entire Sanjeevani mountain when he can't identify the healing herb",
+          "Lakshmana revived; kills Indrajit in revenge combat",
+          "Multiple duels between Rama and Ravana—Ravana's heads keep regenerating",
+          "Final confrontation: Rama invokes Brahmastra, strikes Ravana's heart-center",
+          "Ravana's death—falling from his chariot, the great king defeated",
+          "Rama orders honorable cremation for Ravana, acknowledging his learning and power",
+          "Lanka conquered; Vibhishana crowned as righteous king"
+        ]
+      },
+      {
+        "act_number": 5,
+        "name": "Return and Restoration",
+        "summary": "The victory is bittersweet. When Rama reunites with Sita, he does not embrace her—instead, he coldly questions her chastity, stating that he fought to uphold his honor, not necessarily to take her back. This shocking moment reveals dharma's cruelest paradox: society's laws may demand proof even when the heart knows truth. Sita, devastated by this public humiliation after enduring captivity with perfect virtue, calls for Agni (fire god) to be her witness. She enters the fire—and emerges unburned, with Agni himself testifying to her purity. (Some versions include later exile when rumors persist, and a second test, showing that even proven virtue may not silence society's doubt.) Finally vindicated, they return to Ayodhya where Rama is crowned king. The 14 years of exile have ended exactly as prophesied. Rama establishes Ram Rajya—an era of perfect dharmic rule where justice prevails and people live in harmony. Yet the epic ends with complexity: the price of upholding dharma was immense suffering for those who loved Rama most. The restoration is complete, but the scars remain—Sita's trials, Lakshmana's sacrifice, Hanuman's eternal service. The question lingers: was this the only way? Or does dharma sometimes demand too much?",
+        "key_events": [
+          "Sita freed from Ashoka grove after Ravana's death",
+          "Rama's shocking rejection—publicly questions Sita's chastity despite knowing her virtue",
+          "Sita's anguish and decision to prove her purity through trial by fire (Agni Pariksha)",
+          "Sita enters the burning pyre voluntarily",
+          "Agni emerges carrying Sita unharmed, testifies to her absolute purity",
+          "Rama accepts Sita (some versions say he intended this as public proof for society)",
+          "Return journey to Ayodhya in Pushpaka Vimana (flying chariot)",
+          "Rama shows Sita the path of their exile from above—14 years compressed into a single flight",
+          "Bharata (Rama's brother who ruled as regent) welcomes Rama with Rama's sandals he kept on throne",
+          "Grand coronation—Rama crowned king of Ayodhya",
+          "Establishment of Ram Rajya—the ideal dharmic kingdom",
+          "People live in harmony, justice prevails, prosperity abounds",
+          "Rama rules with perfect wisdom and fairness",
+          "[In some versions: Later exile of pregnant Sita due to public rumors; sons Lava and Kusha born in forest; eventual reunion; Sita's return to Earth Mother; Rama's final departure]"
+        ]
+      }
+    ]
+  },
+  
+  "characters": [
+    {
+      "name": "Rama",
+      "role": "protagonist",
+      "archetype": "Virtuous Hero / Dharma Personified",
+      "core_traits": ["absolutely dutiful—duty before desire always", "righteous to the point of self-sacrifice", "skilled warrior and archer—considered invincible", "compassionate even toward enemies", "patient and controlled—rarely shows emotion", "just and fair—sometimes to painful extremes", "honors his word above all else"],
+      "motivations": ["uphold dharma (righteous duty) at any personal cost", "protect loved ones and innocents", "maintain family honor and father's promises", "prove virtue through action not words", "establish dharmic rule and social order"],
+      "relationships": {
+        "Sita": "devoted husband but bound by dharmic duty—loves her deeply yet subjects her to trial by fire to satisfy social propriety",
+        "Lakshmana": "protective older brother who feels deep gratitude for Lakshmana's sacrifice and loyalty",
+        "Ravana": "moral opposite and worthy adversary—respects his learning even while opposing his actions",
+        "Hanuman": "deeply grateful ally who becomes eternal devotee—recognizes Hanuman's pure devotion",
+        "Dasharatha": "obedient son—honors father's word even when it costs him the throne",
+        "Bharata": "loving brother who refused throne and ruled only as regent"
+      },
+      "arc": "Begins as perfect prince who has never been tested; exile strips away worldly power and forces him to prove virtue through action rather than birth-right; loss of Sita breaks his emotional control for the first time, revealing his humanity beneath the divine; war against Ravana forces him to make difficult moral choices (killing Vali from hiding); final trial of Sita reveals dharma's cruelest demand—social duty may require hurting those you love most; ends as king who has proven worthiness through suffering, establishing ideal rule but carrying the weight of what it cost"
+    },
+    {
+      "name": "Sita",
+      "role": "deuteragonist / co-protagonist",
+      "archetype": "Loyal Partner / Tested Virtue",
+      "core_traits": ["utterly devoted to Rama—chooses hardship with him over luxury without", "strong-willed and determined—not passive despite cultural framing", "virtuous and pure—her chastity is unquestionable to everyone but society", "resilient under suffering—maintains dignity through captivity", "principled—refuses Ravana's offers and threats alike", "proud of her virtue—demands fire trial to prove what should not need proving"],
+      "motivations": ["stand by Rama through all circumstances—exile, poverty, danger", "maintain her dignity and virtue regardless of circumstances", "uphold her vows of marriage even in captivity", "prove her purity to satisfy society's demands", "demonstrate that true devotion transcends comfort"],
+      "relationships": {
+        "Rama": "devoted wife who loves him completely—devastated when he questions her purity, yet willing to prove herself",
+        "Ravana": "captor who desires her—she refuses his threats and temptations, maintaining moral superiority even in imprisonment",
+        "Hanuman": "trusted ally who bridges her isolation—his devotion to Rama makes him her devoted servant too",
+        "Lakshmana": "loyal brother-in-law and protector whom she trusts",
+        "The forest": "accepts simple life without complaint—finds purpose in supporting Rama"
+      },
+      "arc": "Begins as princess who chooses love over luxury, insisting on sharing Rama's exile; forest life tests her adaptation to hardship; abduction puts her virtue under ultimate trial—she maintains purity through threats, temptations, and isolation; rescue brings unexpected humiliation when Rama questions her publicly; fire trial transforms her from passive sufferer to active prover of her own virtue; in some versions, later exile while pregnant reveals that even proven virtue may not be enough for society's judgment; her final return to Earth Mother (in extended versions) suggests that perhaps perfect virtue cannot exist in an imperfect world"
+    },
+    {
+      "name": "Ravana",
+      "role": "antagonist",
+      "archetype": "Powerful Tyrant / Tragic Villain",
+      "core_traits": ["immensely powerful—ten heads symbolize his vast knowledge and strength", "arrogant and prideful—believes himself superior to gods and mortals", "learned scholar—versed in Vedas and sciences, not ignorant brute", "obsessive—once he desires something, cannot let go", "tyrannical ruler—demands absolute obedience", "complex—capable of love (for Sita, his family) but corrupted by entitlement", "refuses counsel—his pride makes him deaf to wisdom"],
+      "motivations": ["possess Sita—not just desire but obsession with having what he cannot", "expand power and prove superiority over divine order", "avenge sister Surpanakha's humiliation", "prove that power supersedes dharma", "maintain absolute control over his kingdom"],
+      "relationships": {
+        "Rama": "rival and moral opposite—respects Rama's power while dismissing his principles",
+        "Sita": "object of obsession—desires her but also respects her virtue in twisted way; cannot force himself on her due to a curse",
+        "Vibhishana": "righteous brother who defects—Ravana rejects his counsel, choosing pride over wisdom",
+        "Mandodari": "his wife who counsels him to return Sita—he ignores her wisdom",
+        "His kingdom": "absolute ruler who has created prosperous but tyrannical state"
+      },
+      "arc": "Begins as invincible demon king who has conquered the three worlds through power and cunning; his sister's humiliation triggers obsession with Sita; elaborate abduction plot succeeds, but Sita's refusal to submit frustrates him—power cannot conquer virtue; warnings from brother Vibhishana and wife Mandodari go unheeded as pride blinds him; war reveals that his might, though vast, cannot overcome righteousness backed by devotion; multiple chances to surrender or return Sita are rejected out of pride; final defeat comes not from superior force but from his own inability to let go of desire; dies acknowledging Rama's superiority, but too late; his tragedy is that immense learning and power were undone by unchecked ego and desire"
+    },
+    {
+      "name": "Hanuman",
+      "role": "supporting hero / devotional ideal",
+      "archetype": "Loyal Servant / Divine Trickster / Devotion Personified",
+      "core_traits": ["utterly devoted to Rama—sees service to Rama as life's entire purpose", "humble despite immense power—doesn't realize own abilities until needed", "clever and resourceful—uses intelligence to complement strength", "powerful beyond measure—can grow giant-sized or microscopic at will", "playful trickster—burns Lanka, teases demons, but always with purpose", "celibate and focused—no personal desires beyond serving Rama", "bridge between mortal and divine—son of wind god, but serves mortal Rama"],
+      "motivations": ["serve Rama with complete devotion—this is not duty but joy", "rescue Sita to fulfill Rama's need", "prove loyalty through impossible feats", "demonstrate that devotion makes anything possible", "protect the righteous and defeat evil"],
+      "relationships": {
+        "Rama": "devoted servant who elevates service to spiritual practice—sees Rama as divine incarnation worthy of complete surrender",
+        "Sita": "serves her as extension of serving Rama—becomes her protector and messenger",
+        "Ravana": "defiant opponent—respects Ravana's power but mocks his moral failings; playful in his opposition",
+        "Sugriva": "his king, but Hanuman's true loyalty is to Rama",
+        "Lakshmana": "fellow devotee of Rama—saves his life by bringing healing mountain"
+      },
+      "arc": "Begins as powerful but uncertain vanara warrior serving Sugriva in exile; meeting Rama awakens his purpose—finds meaning in devotion; test of the ocean crossing forces him to recognize powers he didn't know he possessed—devotion unlocks potential; infiltrating Lanka showcases his cleverness combined with strength; burning Lanka reveals his playful trickster nature within devotional framework; war shows his versatility—warrior, strategist, healer (bringing mountain); his arc is about discovering that pure devotion transforms service into joy and unlocks unlimited potential; becomes eternal devotee who lives on to serve Rama's memory"
+    },
+    {
+      "name": "Lakshmana",
+      "role": "supporting hero / fraternal devotion exemplar",
+      "archetype": "Loyal Brother / Protective Warrior",
+      "core_traits": ["fiercely loyal to Rama—abandons own life to serve brother", "protective and vigilant—constantly guards against threats", "fierce warrior—more aggressive than Rama in combat", "devoted to duty—serves Rama without question or complaint", "hot-tempered—quicker to anger than patient Rama", "sacrificial—gives up wife, kingdom, comfort for brother's sake"],
+      "motivations": ["protect Rama at all costs—this is his dharma", "support family duty and honor", "guard Sita as Rama's most precious responsibility", "prove his loyalty through action and sacrifice", "uphold righteousness by serving the righteous"],
+      "relationships": {
+        "Rama": "devoted younger brother—sees serving Rama as his life's purpose; love mixed with worship",
+        "Sita": "protective brother-in-law—guards her and later feels profound guilt over her abduction",
+        "Urmila": "his wife whom he leaves behind—their separation is another sacrifice for Rama",
+        "Ravana's forces": "fierce opponent—more ruthless in battle than merciful Rama"
+      },
+      "arc": "Begins as prince who voluntarily chooses exile to serve Rama—complete sacrifice of personal life; forest life establishes him as vigilant protector; moment of Sita's abduction is his greatest failure—tricked into leaving his post, carries guilt; war allows him to prove his worth—fights demons, nearly dies, survives; his character arc is about the nobility and cost of complete self-sacrifice in service of a loved one; he has no personal ambition beyond serving Rama, making him the ideal of fraternal devotion"
+    },
+    {
+      "name": "Vibhishana",
+      "role": "supporting character / moral defector",
+      "archetype": "Righteous Dissenter",
+      "core_traits": ["righteous even in demon family—values dharma over loyalty to evil", "wise counselor—sees truth others miss", "courageous in dissent—defies powerful brother to do right", "torn between family and principles—ultimately chooses principles", "pragmatic—understands when cause is lost"],
+      "motivations": ["uphold righteousness even at personal cost", "save his brother and kingdom from destruction if possible", "serve dharma rather than power", "preserve Lanka under righteous rule"],
+      "relationships": {
+        "Ravana": "brother he loves but cannot support—tries to save him through counsel, fails, ultimately opposes him",
+        "Rama": "recognizes as righteous cause—defects to his side, provides crucial intelligence",
+        "Mandodari": "ally in trying to counsel Ravana—both ignored"
+      },
+      "arc": "Begins as voice of reason in Ravana's court—counsels returning Sita, is ignored and mocked; faces impossible choice between family loyalty and moral principle; defection to Rama's side is painful but necessary—chooses righteousness over blood; provides intelligence that helps defeat Ravana; becomes king of Lanka after war, establishing righteous demon kingdom; represents possibility of redemption and moral choice even in corrupt system"
+    }
+  ],
+  
+  "themes": [
+    {
+      "theme": "Duty vs Desire (Dharma vs Kama)",
+      "description": "The central conflict in the epic—characters must repeatedly choose between what they want personally and what duty/righteousness demands. The epic asks: when do these conflict, and what is the right choice?",
+      "manifestations": [
+        "Rama accepting exile—desires throne and life with Sita, but duty to father's word requires exile",
+        "Sita choosing forest hardship—desires palace comfort, but duty to husband overrides",
+        "Lakshmana abandoning wife—desires married life, but duty to brother comes first",
+        "Rama's trial of Sita—personally knows her purity, but public duty demands proof",
+        "Vibhishana defecting from family—desires loyalty to brother, but duty to dharma overrides blood",
+        "The entire premise—personal happiness sacrificed repeatedly for dharmic principles"
+      ]
+    },
+    {
+      "theme": "Loyalty and Devotion (Bhakti)",
+      "description": "Explores different forms of loyalty—marital, fraternal, devotional service—and tests whether they can survive impossible trials. Shows that pure devotion transcends self-interest and enables the impossible.",
+      "manifestations": [
+        "Sita's unwavering faithfulness through captivity—refuses Ravana despite threats and isolation",
+        "Hanuman's devotion to Rama—sees service as spiritual practice, makes impossible leap across ocean",
+        "Lakshmana's fraternal loyalty—14 years of voluntary exile serving brother",
+        "Bharata's refusal of throne—rules only as regent, keeping Rama's sandals on throne",
+        "Jatayu fighting Ravana while mortally outmatched—loyalty to Dasharatha's son unto death"
+      ]
+    },
+    {
+      "theme": "Good vs Evil (Dharma vs Adharma)",
+      "description": "Not simple moral dichotomy—evil (Ravana) is learned and powerful, not ignorant; good (Rama) must make morally complex choices. Explores whether righteousness can overcome raw power.",
+      "manifestations": [
+        "Rama vs Ravana—righteousness vs tyrannical power; virtue vs entitlement",
+        "Sita's resistance in captivity—moral strength vs physical imprisonment",
+        "Vibhishana's defection—righteousness choosing to oppose evil even within family",
+        "The war itself—testing whether dharma backed by devotion defeats adharma backed by might",
+        "Ravana's downfall—showing that power without righteousness ultimately self-destructs"
+      ]
+    },
+    {
+      "theme": "Hubris and Downfall (Pride Before the Fall)",
+      "description": "Examines how excessive pride and inability to accept limits leads to destruction, even for the powerful and learned. Ravana's tragedy is that knowledge without humility becomes arrogance.",
+      "manifestations": [
+        "Ravana's arrogance—believes himself above divine order, entitled to possess Sita",
+        "Refusal of counsel—Ravana ignores wisdom from Vibhishana, Mandodari because pride makes him deaf",
+        "Inability to surrender—multiple chances to return Sita, but pride prevents admission of wrong",
+        "Underestimating opponents—dismisses vanara army and Rama's righteousness as weakness",
+        "Inevitable defeat—hubris creates conditions for own downfall despite great power"
+      ]
+    },
+    {
+      "theme": "Testing and Proof of Virtue",
+      "description": "Virtue in the Ramayana must be tested through suffering and proven through trials. True character is revealed not in comfort but under pressure. Raises question: must goodness always suffer to prove itself?",
+      "manifestations": [
+        "Exile as test—Rama's virtue tested by losing everything through no fault of his own",
+        "Sita's captivity—her purity tested through isolation, threats, and temptation",
+        "Fire trial (Agni Pariksha)—ultimate test of Sita's virtue despite everyone knowing the truth",
+        "War as proof—Rama must prove worthiness through battle, not just claim it through birth",
+        "Hanuman's leap—devotion proven through impossible feat requiring faith over certainty",
+        "The painful question—why must the virtuous suffer to prove what should be self-evident?"
+      ]
+    },
+    {
+      "theme": "Sacrifice and Cost of Righteousness",
+      "description": "Doing the right thing in this epic requires immense personal sacrifice. Questions whether dharma's demands are too high—Sita suffers for society's doubts, Rama sacrifices personal happiness for duty.",
+      "manifestations": [
+        "14 years of exile—price Rama pays for father's honor",
+        "Sita's trials—suffering captivity and fire trial despite being innocent",
+        "Lakshmana's sacrifice—abandons wife and life for 14 years",
+        "Dasharatha's death—heartbreak from sending Rama into exile kills him",
+        "Later exile of pregnant Sita (some versions)—even proven virtue exiled again for public opinion",
+        "The epic's melancholy—victory achieved, but at what personal cost to those who loved most?"
+      ]
+    },
+    {
+      "theme": "The Limits of Dharma",
+      "description": "The epic subtly questions dharma itself—is it always right? Rama's treatment of Sita, killing Vali from hiding, the harshness of exile—all technically dharmic but morally complex. Shows dharma's paradoxes.",
+      "manifestations": [
+        "Sita's fire trial—dharma demands public proof, but is this just? She did nothing wrong.",
+        "Killing Vali from hiding—technically justified (helping Sugriva reclaim throne) but feels dishonorable",
+        "Rama's cold reception of Sita—dharma requires public propriety, but wounds innocent woman",
+        "Sita's later exile while pregnant (some versions)—dharma demands king be above public doubt, but punishes innocent",
+        "The question lingers—is absolute dharma sometimes cruel? Where is compassion in perfect justice?"
+      ]
+    }
+  ],
+  
+  "conflicts": [
+    {
+      "type": "external - man vs man",
+      "description": "Rama vs Ravana—the central conflict between righteous hero and powerful tyrant. Not just physical battle but ideological war between dharma (righteousness, duty, moral order) and adharma (tyranny, entitlement, selfish desire). Tests whether virtue can defeat raw power.",
+      "stakes": "Personal: Rescue of Sita and restoration of Rama's family; Cosmic: Whether dharmic order or tyrannical power will rule; Moral: Whether righteousness is real or just naive idealism"
+    },
+    {
+      "type": "external - man vs society",
+      "description": "Characters struggle against social expectations and dharmic codes that may conflict with personal truth. Sita must prove purity to satisfy society despite actual innocence. Rama must uphold social propriety even when it hurts those he loves.",
+      "stakes": "Personal reputation, social standing, ability to rule; the question of whether individual truth matters less than public perception"
+    },
+    {
+      "type": "internal - man vs self",
+      "description": "Characters' internal struggles between desire and duty, between emotion and dharmic responsibility. Rama's grief vs his dharmic composure; Sita's hurt vs her devotion; Ravana's desire vs his knowledge of right/wrong.",
+      "stakes": "Personal integrity, self-respect, moral character, spiritual development; the question of who you are when tested"
+    },
+    {
+      "type": "systemic - order vs chaos",
+      "description": "Cosmic conflict between righteous social order (Ram Rajya ideal) and tyrannical disorder (Ravana's rule). The war is not just personal but represents battle for what kind of world will exist—one based on dharma or one based on power.",
+      "stakes": "Structure of society, moral order of the universe, the question of whether the world rewards virtue or power"
+    },
+    {
+      "type": "philosophical - faith vs doubt",
+      "description": "Can devotion move mountains? Can righteousness defeat impossible odds? Hanuman's leap requires faith beyond reason; Rama's army building the impossible bridge; the belief that doing right will ultimately triumph despite appearances.",
+      "stakes": "Whether faith and devotion have real power or are just comforting illusions; whether the universe has moral structure or is indifferent"
+    }
+  ],
+  
+  "symbolic_elements": [
+    {
+      "element": "The Forest / Exile (Dandaka Vana)",
+      "meaning": "Testing ground where worldly power is stripped away and true character revealed; separation from civilization that paradoxically enables spiritual growth; wilderness as place of both danger and authenticity; exile as transformative crucible that changes prince into proven hero"
+    },
+    {
+      "element": "Lanka - The Golden Fortress",
+      "meaning": "Fortress of evil that appears glorious on surface—Ravana's kingdom is wealthy and powerful but morally corrupt; isolation (island across ocean) represents both military strength and moral separation from dharmic world; golden city that must be burned symbolizes how impressive appearances can mask internal rot; the fact that a demon kingdom can be prosperous challenges simple equation of goodness with success"
+    },
+    {
+      "element": "The Bridge to Lanka (Ram Setu / Adam's Bridge)",
+      "meaning": "Unity of purpose overcoming impossible obstacles—individual vanaras cannot cross ocean, but collective action succeeds; stones that float because they bear Rama's name show how devotion makes impossible possible; physical manifestation of faith literally bridging the gap between mortal realm and demon fortress; collective effort guided by righteousness achieving what individuals cannot"
+    },
+    {
+      "element": "Hanuman's Leap Across the Ocean",
+      "meaning": "Faith transcending physical limitations—Hanuman doesn't know if he can make it but leaps anyway; devotion unlocking hidden potential (he discovers his powers through serving Rama); the leap as act of pure service without guarantee of success; symbolizes how devotion enables believers to accomplish the seemingly impossible when motivated by love rather than ego"
+    },
+    {
+      "element": "The Golden Deer (Maya Mriga)",
+      "meaning": "Deceptive beauty and desire leading to destruction—Sita wants the impossible beauty, ignoring warnings; the danger of wanting what seems too good to be true; maya (illusion) causing downfall; how appearances deceive and desire blinds wisdom; the price of wanting something we cannot/should not have"
+    },
+    {
+      "element": "Sita's Fire Trial (Agni Pariksha)",
+      "meaning": "Truth proven through ultimate test—fire purifies and reveals; fire as divine witness when human judgment fails; the cruelty of demanding proof of innocence from the victim; fire as cleansing that should not be necessary but society demands; the painful question—why must innocence be proven through suffering?"
+    },
+    {
+      "element": "Ravana's Ten Heads",
+      "meaning": "Vast knowledge and intellect—Ravana studied extensively; multiple perspectives and awareness; but also fragmentation and internal conflict—ten heads cannot agree; knowledge without wisdom or moral compass becomes mere cleverness; the paradox that being learned doesn't mean being wise; heads growing back symbolize how defeating evil in one form doesn't end it—must strike the heart"
+    },
+    {
+      "element": "The Ashoka Grove (Sita's Prison)",
+      "meaning": "Beautiful prison representing comfort without freedom—Ravana gives Sita luxury but no liberty; isolation in apparent paradise as form of torture; Ashoka trees (sorrowless) ironically the site of greatest sorrow; the grove as space where virtue is tested through isolation—can purity survive without witnesses?"
+    },
+    {
+      "element": "Rama's Bow (Kodanda)",
+      "meaning": "Righteous power and dharmic strength—weapon is extension of virtue; the bow that only righteous can string/wield properly; instrument of divine justice; Rama's skill with bow representing his dharmic authority; contrast to Ravana's brute force—Rama's power is precise, justified, controlled"
+    },
+    {
+      "element": "Jatayu's Sacrifice",
+      "meaning": "Loyalty unto death from unlikely source—elderly vulture fights impossible odds; honoring old friendship (with Rama's father) beyond reason; witness who can tell truth of Sita's abduction; dying to serve dharma even when success is impossible; proof that righteousness inspires sacrifice across species and generations"
+    }
+  ]
+}

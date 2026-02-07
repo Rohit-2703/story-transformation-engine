@@ -1,0 +1,146 @@
+{
+  "title": "Romeo and Juliet",
+  "source_type": "play",
+  "origin": "William Shakespeare",
+  "summary": "Two young lovers from feuding families in Verona fall in love and secretly marry, but miscommunication and entrenched hatred lead to their tragic deaths.",
+  "structure": {
+    "acts": [
+      {
+        "act_number": 1,
+        "name": "Feud and First Meeting",
+        "summary": "The Montague and Capulet feud erupts in the streets. Romeo, a Montague, and Juliet, a Capulet, meet at a masked ball and fall in love at first sight.",
+        "key_events": [
+          "Street brawl between Montagues and Capulets",
+          "Prince warns both houses",
+          "Romeo attends Capulet feast in disguise",
+          "Romeo and Juliet meet and discover each other's family"
+        ]
+      },
+      {
+        "act_number": 2,
+        "name": "Secret Vows",
+        "summary": "Romeo and Juliet confess their love at the balcony and arrange a secret marriage, hoping to end the feud through their union.",
+        "key_events": [
+          "Balcony scene confession of love",
+          "Romeo seeks Friar Laurence's help",
+          "Secret wedding plans",
+          "Private marriage ceremony"
+        ]
+      },
+      {
+        "act_number": 3,
+        "name": "Violence and Banishment",
+        "summary": "Tybalt kills Mercutio; Romeo kills Tybalt in revenge and is banished from Verona, tearing the lovers apart.",
+        "key_events": [
+          "Tybalt challenges Romeo",
+          "Mercutio is killed",
+          "Romeo kills Tybalt",
+          "Prince banishes Romeo"
+        ]
+      },
+      {
+        "act_number": 4,
+        "name": "Desperate Plans",
+        "summary": "Juliet faces forced marriage to Paris and agrees to a risky sleeping potion plan with Friar Laurence to reunite with Romeo.",
+        "key_events": [
+          "Capulets arrange Juliet's marriage to Paris",
+          "Juliet threatens suicide",
+          "Friar Laurence proposes the potion plan",
+          "Juliet drinks the potion"
+        ]
+      },
+      {
+        "act_number": 5,
+        "name": "Tragic Miscommunication",
+        "summary": "Romeo, not receiving the message about the potion, believes Juliet dead, kills himself beside her, and Juliet wakes to kill herself as well.",
+        "key_events": [
+          "Message to Romeo fails to arrive",
+          "Romeo buys poison",
+          "Romeo kills himself in the tomb",
+          "Juliet awakens and kills herself"
+        ]
+      }
+    ]
+  },
+  "characters": [
+    {
+      "name": "Romeo",
+      "role": "protagonist",
+      "archetype": "Impulsive Romantic",
+      "core_traits": ["passionate", "impulsive", "idealistic", "loyal", "sensitive"],
+      "motivations": ["pursue true love", "escape family feud", "protect Juliet"],
+      "relationships": {
+        "Juliet": "devoted lover",
+        "Mercutio": "close friend",
+        "Benvolio": "cousin and friend",
+        "Tybalt": "reluctant enemy by circumstance"
+      },
+      "arc": "Transforms from infatuated youth to committed lover whose impulsive choices lead to tragedy"
+    },
+    {
+      "name": "Juliet",
+      "role": "deuteragonist",
+      "archetype": "Determined Lover",
+      "core_traits": ["intelligent", "resolute", "loyal", "brave", "emotionally intense"],
+      "motivations": ["pursue authentic love", "assert agency over her life", "transcend family hatred"],
+      "relationships": {
+        "Romeo": "devoted lover",
+        "Nurse": "confidante and caretaker",
+        "Parents": "beloved yet controlling"
+      },
+      "arc": "Grows from obedient daughter to self-determining woman whose devotion leads to sacrifice"
+    },
+    {
+      "name": "Tybalt",
+      "role": "antagonist",
+      "archetype": "Hot-Headed Enforcer",
+      "core_traits": ["proud", "aggressive", "honor-bound", "easily provoked"],
+      "motivations": ["defend family honor", "punish perceived insults"],
+      "relationships": {
+        "Juliet": "cousin",
+        "Romeo": "sworn enemy"
+      },
+      "arc": "Escalates conflict through rigid pride, becoming a catalyst for tragedy"
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Love vs Social Order",
+      "description": "Personal love clashes with family loyalty and social expectations",
+      "manifestations": ["Secret marriage", "Defiance of parents", "Willingness to die for love"]
+    },
+    {
+      "theme": "Fate and Miscommunication",
+      "description": "Seemingly fated events and failed messages shape tragic outcomes",
+      "manifestations": ["Missed letter", "Uninformed decisions", "Timing of deaths"]
+    },
+    {
+      "theme": "The Cost of Feuds",
+      "description": "Entrenched hatred destroys the next generation",
+      "manifestations": ["Street violence", "Deaths of the young", "Reconciliation only after tragedy"]
+    }
+  ],
+  "conflicts": [
+    {
+      "type": "external",
+      "description": "Montague vs Capulet feud",
+      "stakes": "Honor, social standing, and the lives of the younger generation"
+    },
+    {
+      "type": "internal",
+      "description": "Romeo and Juliet must choose between family duty and personal love",
+      "stakes": "Identity, belonging, and personal integrity"
+    }
+  ],
+  "symbolic_elements": [
+    {
+      "element": "Poison",
+      "meaning": "Destructive consequences of hatred and impulsive decisions"
+    },
+    {
+      "element": "Night",
+      "meaning": "Cover for forbidden love and temporary escape from social constraints"
+    }
+  ]
+}
+
