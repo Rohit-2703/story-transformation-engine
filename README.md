@@ -211,7 +211,7 @@ This ensures characters remain recognizable and emotionally authentic even when 
 
 ```bash
 git clone https://github.com/Rohit-2703/story-transformation-engine.git
-cd story-transformer
+cd story-transformation-engine
 ```
 
 ### Step 2: Create Virtual Environment
@@ -235,11 +235,9 @@ pip install -r requirements.txt
 ### Step 4:  Create a env file and Configure your openAI API Key
 
 ```bash
-# Copy the example environment file
-OPENAI_API_KEY=sk-proj-...# Your OPENAI_API_KEY here
-
 # Edit .env and add your OpenAI API key
-# OPENAI_API_KEY=your-api-key-here
+OPENAI_API_KEY=sk-proj-...# Your OPENAI_API_KEY here
+(After this kill the terminal and start a new terminal)
 ```
 
 
@@ -261,6 +259,9 @@ The interface will open in your browser where you can:
 - See all transformation outputs including character DNA, critical moments, and metadata
 
 **Note:** The Streamlit UI is the primary interface for using the system. All transformations are performed through the web interface.
+
+Example of what the input should look like for a custom story and custom narration and universe is provided in this link:
+([Click here!](https://drive.google.com/drive/folders/16Z4uZca1xT2onTcYxpnIrLnVgyXA893S?usp=sharing))
 
 ## Output Files
 
@@ -361,16 +362,6 @@ Key Mappings:
 - Bridge to Lanka → Network infiltration
 - Epic battle → Cyber warfare
 
-## Credits
-
-Created as a demonstration of systematic AI engineering.
-
-**Core Principles Demonstrated**:
-- System thinking over one-off prompting
-- Framework design for reusable transformation
-- Character DNA as innovative abstraction
-- Validation and quality control
-- Clear separation of concerns
 - Modular, testable architecture
 
 ## License

@@ -57,7 +57,7 @@ class StoryTransformationEngine:
     ) -> dict:
         """Complete transformation pipeline"""
         # Create output directory
-        Path(output_dir).mkdir(exist_ok=True)
+        Path(output_dir).mkdir(parents=True, exist_ok=True)
 
         # Validate style profile
         if custom_style_profile:
