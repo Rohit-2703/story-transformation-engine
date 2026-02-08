@@ -238,9 +238,9 @@ pip install -r requirements.txt
 ### Step 4:  Create a env file and Configure your openAI API Key
 
 ```bash
-# Edit .env and add your OpenAI API key
+# Edit .env and add your OpenAI API key (You will need an API key with Paid Credits or else you will get quota exceeded errors)
 OPENAI_API_KEY=sk-proj-...# Your OPENAI_API_KEY here
-(After this kill the terminal and start a new terminal)
+#(After this kill the terminal and start a new terminal)
 ```
 
 
