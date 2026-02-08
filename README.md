@@ -202,7 +202,10 @@ This ensures characters remain recognizable and emotionally authentic even when 
 ## Prerequisites
 
 - Python 3.8 or higher
-- OpenAI API key ([Get one here](https://platform.openai.com/api-keys))
+- **OpenAI API key with paid credits** ([Get one here](https://platform.openai.com/api-keys))
+  - **Important:** The free tier has very strict rate limits (3 requests/minute) that will cause "429 Rate Limit Exceeded" errors
+  - This system makes many API calls (character DNA extraction, universe design, plot transformation, scene generation, etc.)
+  - A paid OpenAI account is required to avoid rate limit errors during transformation
 - Git (for cloning the repository)
 
 ## Installation
@@ -343,10 +346,9 @@ export OPENAI_API_KEY=sk-your-actual-key-here
 pip install streamlit
 ```
 
-**Issue: Rate limit errors**
-- Wait a few minutes between transformations
-- Reduce `MAX_PARALLEL_REQUESTS` in `config.py`
-- Check your OpenAI account usage limits
+**Issue: Rate limit errors (429 errors)**
+- **Free tier limitation:** OpenAI's free tier only allows 3 requests/minute, which is insufficient for this system
+- **Solution:** Upgrade to a paid OpenAI account. The system requires many API calls and needs higher rate limits.
 
 ## Example Transformation
 
